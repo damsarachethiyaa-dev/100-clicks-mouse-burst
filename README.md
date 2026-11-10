@@ -30,13 +30,7 @@
   </p>
 
   <p>
-    <a href="https://github.com/damsarachethiyaa-dev/100-clicks-mouse-burst/releases">
-      <img src="https://img.shields.io/github/downloads/damsarachethiyaa-dev/100-clicks-mouse-burst/total?style=for-the-badge&logo=github&logoColor=white&label=TOTAL%20DOWNLOADS&labelColor=23272e&color=00e676" alt="Total downloads" />
-    </a>
-  </p>
-
-  <p>
-    <img src="docs/readme-stats.svg" width="606" alt="100 clicks per press, 1 millisecond timer precision, F8 F6 and Escape hotkeys" />
+    <img src="docs/readme-stats.svg" width="606" alt="Downloads, 100 clicks per press, 1 millisecond timer precision" />
   </p>
 
 
