@@ -1,20 +1,42 @@
-# ⚡ 100-Clicks Mouse Burst Multiplier — Cyber Elite Edition
-
 <div align="center">
 
-<img src="app_icon.png" width="128" height="128" alt="100 Clicks Burst Icon" />
+  <a href="https://github.com/damsarachethiyaa-dev/100-clicks-mouse-burst">
+    <img src="app_icon.png" width="112" alt="100-Clicks Mouse Burst icon" />
+  </a>
 
-### *Hyper-Speed Hardware-Level Mouse Multiplier & Autoclicker for Windows*
+  # 100-Clicks Mouse Burst
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?logo=windows&logoColor=white)](https://microsoft.com/windows)
-[![GUI](https://img.shields.io/badge/GUI-CustomTkinter%20Cyber-00f0ff)](https://github.com/TomSchimansky/CustomTkinter)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Release](https://img.shields.io/badge/Download-Standalone%20EXE-ffd600?logo=windows)](100ClicksBurst.exe)
+  ### Desktop App — Windows 10 & 11
 
-**Turns 1 physical mouse click into 100 rapid clicks automatically in any game, desktop software, or browser.**
+  **One click in. One hundred clicks out.**  
+  *Hardware-speed mouse multiplier with a 60 FPS particle test arena • hotkeys • emergency stop.*
+
+  <br />
+
+  <p>
+    <a href="https://github.com/damsarachethiyaa-dev/100-clicks-mouse-burst/raw/main/100ClicksBurst.exe"><img src="https://img.shields.io/badge/DOWNLOAD-100CLICKSBURST.EXE-ffd600?style=for-the-badge&labelColor=23272e&logo=windows&logoColor=white" alt="DOWNLOAD 100CLICKSBURST.EXE" /></a>
+    &nbsp;
+    <a href="https://github.com/damsarachethiyaa-dev/100-clicks-mouse-burst/releases/latest"><img src="https://img.shields.io/badge/RELEASE-V1.0.0-00e676?style=for-the-badge&labelColor=23272e&logo=github&logoColor=white" alt="RELEASE V1.0.0" /></a>
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/PLATFORM-WINDOWS_10_%7C_11-0078D6?style=for-the-badge&labelColor=23272e&logo=windows&logoColor=white" alt="PLATFORM WINDOWS 10 | 11" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/PYTHON-3.10+-3776AB?style=for-the-badge&labelColor=23272e&logo=python&logoColor=white" alt="PYTHON 3.10+" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/GUI-CUSTOMTKINTER-00f0ff?style=for-the-badge&labelColor=23272e" alt="GUI CUSTOMTKINTER" />
+    &nbsp;
+    <a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-ff6d00?style=for-the-badge&labelColor=23272e" alt="LICENSE MIT" /></a>
+  </p>
+
+  <p>
+    <img src="docs/readme-stats.svg" width="606" alt="100 clicks per press, 1 millisecond timer precision, F8 F6 and Escape hotkeys" />
+  </p>
+
 
 </div>
+
+<br />
 
 ---
 
