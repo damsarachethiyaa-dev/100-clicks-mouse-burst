@@ -10,7 +10,7 @@ echo Press F6 anytime to pause/resume.
 echo Press ESC for emergency stop.
 echo.
 cd /d "%~dp0"
-C:\Python314\python.exe burst_clicker.py
+python burst_clicker.py
 if %ERRORLEVEL% NEQ 0 (
     echo.
     echo [ERROR] An issue occurred while running the script.

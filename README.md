@@ -14,9 +14,9 @@
   <br />
 
   <p>
-    <a href="https://github.com/damsarachethiyaa-dev/100-clicks-mouse-burst/raw/main/100ClicksBurst.exe"><img src="https://img.shields.io/badge/DOWNLOAD-100CLICKSBURST.EXE-ffd600?style=for-the-badge&labelColor=23272e&logo=windows&logoColor=white" alt="DOWNLOAD 100CLICKSBURST.EXE" /></a>
+    <a href="https://github.com/damsarachethiyaa-dev/100-clicks-mouse-burst/releases/latest/download/100ClicksBurst.exe"><img src="https://img.shields.io/badge/DOWNLOAD-100CLICKSBURST.EXE-ffd600?style=for-the-badge&labelColor=23272e&logo=windows&logoColor=white" alt="DOWNLOAD 100CLICKSBURST.EXE" /></a>
     &nbsp;
-    <a href="https://github.com/damsarachethiyaa-dev/100-clicks-mouse-burst/releases/latest"><img src="https://img.shields.io/badge/RELEASE-V1.0.0-00e676?style=for-the-badge&labelColor=23272e&logo=github&logoColor=white" alt="RELEASE V1.0.0" /></a>
+    <a href="https://github.com/damsarachethiyaa-dev/100-clicks-mouse-burst/releases/latest"><img src="https://img.shields.io/badge/RELEASE-V1.1.0-00e676?style=for-the-badge&labelColor=23272e&logo=github&logoColor=white" alt="RELEASE V1.1.0" /></a>
   </p>
 
   <p>
@@ -66,14 +66,11 @@
 
 ## 🚀 Quick Start (No Python Required)
 
-1. Clone or download this repository:
-   ```bash
-   git clone https://github.com/damsarachethiyaa-dev/100-clicks-mouse-burst.git
-   cd 100-clicks-mouse-burst
-   ```
-2. Run the standalone executable:
-   * Double-click [**`100ClicksBurst.exe`**](100ClicksBurst.exe)
-   * *(Optional: Double-click [**`Run_As_Administrator.bat`**](Run_As_Administrator.bat) if using inside games with elevated anti-cheat like Roblox or Minecraft).*
+1. Download [**`100ClicksBurst.exe`**](https://github.com/damsarachethiyaa-dev/100-clicks-mouse-burst/releases/latest/download/100ClicksBurst.exe).
+2. Double-click it. It isn't code-signed, so Windows may warn you: **More info → Run anyway**.
+3. Burst mode is on as soon as the window opens: every right click becomes 100 clicks. Press **F6** to pause.
+
+If a game runs as administrator, right-click the file and choose **Run as administrator**.
 
 ---
 
@@ -91,7 +88,7 @@ Requirements: Python 3.10+ on Windows.
    ```
 3. To rebuild the standalone `.exe`:
    ```bash
-   python -m PyInstaller --onefile --noconsole --icon=app_icon.ico --collect-all customtkinter --name="100ClicksBurst" burst_clicker.py
+   python -m PyInstaller --onefile --noconsole --icon=app_icon.ico --add-data "app_icon.ico;." --collect-all customtkinter --name="100ClicksBurst" burst_clicker.py
    ```
 
 ---
@@ -99,9 +96,8 @@ Requirements: Python 3.10+ on Windows.
 ## 📂 Project Structure
 
 ```
-├── 100ClicksBurst.exe      # Compiled standalone Windows executable (Ready to run)
 ├── burst_clicker.py        # Main Python source code with CustomTkinter & Canvas engine
-├── burst_clicker.ahk       # Alternative AutoHotkey script (v1/v2 compatible)
+├── burst_clicker.ahk       # Alternative AutoHotkey script (v1.1)
 ├── app_icon.ico            # High-resolution multi-size Windows icon
 ├── app_icon.png            # PNG logo asset
 ├── test_clicks.html        # Interactive browser click test page

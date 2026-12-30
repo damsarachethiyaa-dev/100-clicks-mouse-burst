@@ -1,7 +1,7 @@
 ; ====================================================================
 ; 100-Clicks Mouse Burst (AutoHotkey Script)
 ; 1 Right Click -> 100 Rapid Right Clicks
-; Works with AutoHotkey v1.1+ and v2.0+
+; Works with AutoHotkey v1.1
 ; ====================================================================
 
 #NoEnv
